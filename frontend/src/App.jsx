@@ -93,7 +93,7 @@ function App() {
       <section className="todo-form">
         <input
           value={newTitle}
-          onChange={(event) => setNewTitle(event.target.value)}
+          onChange={(event) => setNewTitle(event.target.values)}
           onKeyDown={(event) => event.key === 'Enter' && addTodo()}
           placeholder="Add a new todo"
         />
