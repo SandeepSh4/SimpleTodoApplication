@@ -87,7 +87,7 @@ function App() {
     <div className="app-shell">
       <header>
         <h1>Todo App</h1>
-        <p>Simple React + Node todo application.</p>
+        <p>Start managing your tasks</p>
       </header>
 
       <section className="todo-form">
